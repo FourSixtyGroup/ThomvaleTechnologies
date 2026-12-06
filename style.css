@@ -142,3 +142,4 @@ footer p{color:var(--steel);font-size:.95rem;max-width:34ch;margin-top:1rem}
 /* start a project page background: same settings as home */
 #p-contact{background:transparent;border:0}
 #p-contact .wrap{position:relative;z-index:2}
+footer{position:relative;z-index:3}
