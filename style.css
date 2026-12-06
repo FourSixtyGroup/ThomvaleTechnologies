@@ -122,3 +122,23 @@ footer p{color:var(--steel);font-size:.95rem;max-width:34ch;margin-top:1rem}
 .hero-img::after{background:linear-gradient(to bottom,rgba(5,5,5,.6),rgba(5,5,5,.25) 30%,rgba(5,5,5,.35) 70%,rgba(5,5,5,.8))}
 [data-page=home]:not(.hero){position:relative;z-index:2}
 @media(max-width:600px){.hero-img{width:80%;opacity:.3}}
+/* about page background: same settings as home */
+.about-img .hero-pic{object-position:50% 50%}
+#p-about{background:transparent;border:0}
+#p-about .wrap{position:relative;z-index:2}
+#p-about .lead{color:var(--silver);text-shadow:0 2px 14px #000}
+/* services page background: same settings as home */
+#p-services .wrap{position:relative;z-index:2}
+#p-services .lead{color:var(--silver);text-shadow:0 2px 14px #000}
+/* why page background: same settings as home */
+#p-why .wrap{position:relative;z-index:2}
+#p-why .lead,#p-why .why p{color:var(--silver);text-shadow:0 2px 14px #000}
+#p-why .item p{color:var(--silver);text-shadow:0 2px 14px #000}
+/* why page: make the lit person clearly visible */
+.why-img{opacity:.55}
+.why-img::after{background:linear-gradient(to bottom,rgba(5,5,5,.45),transparent 25%,transparent 75%,rgba(5,5,5,.6))}
+.why-img .hero-pic{object-position:50% 58%}
+@media(max-width:600px){.why-img{opacity:.5;width:100%;-webkit-mask-image:none;mask-image:none}}
+/* start a project page background: same settings as home */
+#p-contact{background:transparent;border:0}
+#p-contact .wrap{position:relative;z-index:2}
